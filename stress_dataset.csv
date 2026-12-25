@@ -1,0 +1,41 @@
+text,label
+"I have many assignments to complete",Stress
+"I feel overwhelmed by my deadlines",Stress
+"I am finding it difficult to manage my tasks",Stress
+"I am worried about my upcoming exams",Stress
+"I completed my work for today",Not Stress
+"I enjoyed learning Python today",Not Stress
+"I am planning my schedule for tomorrow",Not Stress
+"I had a productive day",Not Stress
+"I have several assignments due this week",Stress
+"I am struggling to finish my college tasks",Stress
+"My project deadline is approaching quickly",Stress
+"I have too many tasks on my schedule",Stress
+"I am finding it hard to focus on my studies",Stress
+"I have multiple exams to prepare for",Stress
+"I am concerned about completing my project",Stress
+"My pending assignments are piling up",Stress
+"I feel pressured by my academic workload",Stress
+"I have not finished preparing my presentation",Stress
+"I am worried about meeting the submission date",Stress
+"My study schedule feels difficult to manage",Stress
+"I have several college responsibilities today",Stress
+"I am finding my coursework challenging",Stress
+"I need to complete many tasks before Friday",Stress
+"I am having difficulty managing my deadlines",Stress
+"I finished my assignments before the deadline",Not Stress
+"I revised my lessons according to my schedule",Not Stress
+"I completed my project work today",Not Stress
+"I am enjoying my programming practice",Not Stress
+"I attended my classes and understood the lessons",Not Stress
+"I organized my study materials today",Not Stress
+"I completed my presentation successfully",Not Stress
+"I am following my weekly study plan",Not Stress
+"I learned a new Python concept today",Not Stress
+"I submitted my assignment on time",Not Stress
+"I had enough time to complete my coursework",Not Stress
+"I am making steady progress on my project",Not Stress
+"I enjoyed working with my classmates",Not Stress
+"I prepared my notes for the next class",Not Stress
+"I completed my planned tasks for today",Not Stress
+"I am satisfied with my study progress",Not Stress

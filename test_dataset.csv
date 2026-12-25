@@ -1,0 +1,9 @@
+text,label
+"I have three assignments due tomorrow",Stress
+"I am worried about my project submission",Stress
+"My exams and deadlines are difficult to manage",Stress
+"I have too much coursework to complete today",Stress
+"I completed my Python assignment today",Not Stress
+"I enjoyed studying with my classmates",Not Stress
+"I finished preparing my presentation",Not Stress
+"I am making progress with my college project",Not Stress
