@@ -1,7 +1,11 @@
 # I-Powered Academic Text Classification
 
 An experimental Natural Language Processing (NLP) application that classifies academic-workload text using a **Multinomial Naive Bayes** machine learning algorithm.
+## 🚀 Live Demo
 
+Try the deployed application here:
+
+[Open Academic Text Classifier](https://academic-text-classifier-puviya.streamlit.app/)
 ## Features
 
 - **Individual Text Analysis:** Classifies a single text input.
